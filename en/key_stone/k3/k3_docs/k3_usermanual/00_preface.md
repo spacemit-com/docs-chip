@@ -8,6 +8,7 @@ sidebar_position: 1
 
 | Version | Date | Notes |
 | --- | --- | --- |
+| **V1.16** | 2026.12.08 | Updated Section 1.2 CPU max frequency as 2.2 GHz |
 | **V1.15** | 2026.11.23 | Updated Section 12.1.1 to clarify DPU output configurations and simultaneous display capabilities |
 | **V1.14** | 2026.11.11 | - Updated Section 4.1 CPU and VDD0V8_DDR operating conditions and added a remarks column; <br>- Updated Section 4.2.1 CPU and VDD0V8_DDR absolute maximum ratings; <br>- Updated Section 16.3.1 for number of timers |
 | **V1.13** | 2026.09.24 | Updated Section 4.2.1 dual-voltage GPIO absolute maximum supply |
