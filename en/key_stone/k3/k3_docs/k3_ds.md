@@ -12,6 +12,7 @@ Click to download [K3 Datasheet (PDF)](https://cdn-resource.spacemit.com/file/ch
 
 | Version | Date | Notes |
 | --- | --- | --- |
+| **V1.12** | 2026.12.08 | Updated Section 1.2 CPU max frequency as 2.2 GHz |
 | **V1.11** | 2026.11.23 | Updated Sections 2.5.1 and 2.5.3 to clarify DPU output configurations and single-display DP/eDP resolutions |
 | **V1.10** | 2026.11.11 | - Updated Section 5.1 CPU and VDD0V8_DDR operating conditions and added a remarks column; <br>- Updated Section 5.2.1 CPU and VDD0V8_DDR absolute maximum ratings |
 | **V1.9** | 2026.09.24 | Updated Section 5.2.1 dual-voltage GPIO absolute maximum supply |
@@ -40,7 +41,7 @@ The K3 series chips are mainly used in AI consumer hardware, such as AI smart ho
 
 - 8 × X100™ 64-bit RISC-V cores (quad-issue, out-of-order)  
 - Total CPU performance: 130 KDMIPS  
-- SPECint2006 > 9.0 per GHz; max frequency 2.4 GHz  
+- SPECint2006 > 9.0 per GHz; max frequency 2.2 GHz  
 - Shared 8 MB L2 cache across 8 cores  
 
 **AI Computing Subsystem**  

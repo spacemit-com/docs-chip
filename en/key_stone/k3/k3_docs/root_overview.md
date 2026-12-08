@@ -15,7 +15,7 @@ SpacemiT K3 series chips adopt RISC-V homogeneous integrated computing technolog
 The K3 series chips are mainly used in AI consumer hardware, such as AI smart home devices, AI-powered conference and office solutions, AI content creation tools, AI-driven e-commerce and retail systems, and other fields.
 
 - **Exceptional CPU Performance**
-  8 high-performance X100 cores, up to 2.4 GHz, delivering 130 KDMIPS
+  8 high-performance X100 cores, up to 2.2 GHz, delivering 130 KDMIPS
   RVA23 profile compliant, with single-core SPECint2006 > 9.0/GHz (comparable to Arm Cortex-A76)
 
 - **General-Purpose AI Performance**

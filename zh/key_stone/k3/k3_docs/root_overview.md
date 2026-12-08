@@ -15,7 +15,7 @@ SpacemiT Key Stone K3 系列芯片采用 RISC-V 同构融合计算技术，集�
 K3 系列芯片主要应用在 AI 消费硬件如 AI 智慧家居、AI 会议办公、AI 内容创作、AI 电商零售等领域。
 
 - **卓越的 CPU 性能**
-  8 个高性能计算大核 X100，最大主频 2.4 GHz，130 KDMIPS 算力
+  8 个高性能计算大核 X100，最大主频 2.2 GHz，130 KDMIPS 算力
   支持完整 RVA23 Profile，单核 SPECint2006 > 9.0/GHz，等效 ARM A76
 
 - **通用 AI 算力**
