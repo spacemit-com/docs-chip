@@ -10,6 +10,7 @@ Click to download [P1 Datasheet (PDF)](https://cdn-resource.spacemit.com/file/ch
 
 | Version | Date       | Notes    |
 |---------|------------|----------|
+| V2.2    | 2026.12.24 | Fixed BCHG_ISET coin-cell charging current setting mapping         |
 | V2.1    | 2026.05.21 | Updated register description                      |
 | V2.0    | 2025.03.31 | Restructured and improved the quality of all content of the whole document                         |
 | V1.3    | 2025.03.28 | Quick revision of all content of the whole document                                                |
@@ -2348,7 +2349,7 @@ The basic attributes of registers are defined in [Table 7-1](#table-7-1-register
 | Addr | Bits | Field Name | Attr | Default | Description                                                                                         |
 | ---- | ---- | ---------- | ---- | ------- | --------------------------------------------------------------------------------------------------- |
 | 0x45 | 7:5  | Reserved   | RV   | 0       | Reserved                                                                                            |
-|      | 4:3  | BCHG_ISET  | RW   | 0x0     | Coin-cell charging current setting:<br>`00`: 500 µA<br>`01`: 1 mA<br>`10`: 2 mA<br>`11`: 4 mA   |
+|      | 4:3  | BCHG_ISET  | RW   | 0x0     | Coin-cell charging current setting:<br>`00`: 1 mA<br>`01`: 500 µA<br>`10`: 2 mA<br>`11`: 4 mA   |
 |      | 2:1  | BCHG_VSET  | RW   | 0x0     | Coin-cell charging voltage setting:<br>`00`: 2.8 V<br>`01`: 2.9 V<br>`10`: 3.0 V<br>`11`: 3.1 V |
 |      | 0    | BCHG_EN    | RW   | 0x0     | Coin-cell charging enable:<br>`0`: Disabled<br>`1`: Enabled                                         |
 
